@@ -15,6 +15,8 @@ while contador <=10:
     print(contador)
     contador +=1
 
+#______________________________________#
+
 def calcula_IMC(peso, altura):
     return peso/(altura*altura)
 
