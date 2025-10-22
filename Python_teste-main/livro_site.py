@@ -9,8 +9,9 @@ navegador.get("https://books.toscrape.com/")
 
 time.sleep(5)
 
-nomeLivro = navegador.find_element(By.TAG_NAME, "h3")
-nomeLivro = h3.find_element(By.TAG_NAME, "a")
+nomeLivro = navegador.find_element(By.CSS_SELECTOR, "article h3 a").get_attribute("title")
+
 print(nomeLivro)
 
 time.sleep(5)
+
